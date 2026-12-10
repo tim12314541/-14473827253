@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: durak-online-server
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /health
+    numInstances: 1
